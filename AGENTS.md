@@ -32,3 +32,7 @@ Do not present constructed symbolic-regression examples as independent discovery
 ## Repository security
 
 Keep `.venv`, `logs`, `runs`, `candidates`, `data/evidence.sqlite3`, imported documents, and diagnostic ZIPs out of public commits. The local server is not production-hardened. Public CI must not upload private host diagnostics.
+
+## Shared coding practice
+
+For coding and documentation maintenance, use the [Superior MI agent-assisted engineering standard](https://github.com/Superior-MI-Labs/.github/blob/main/docs/architecture/AGENT-CODING.md). Keep this repository's existing owner, verification and release gates; use focused context, reproducible acceptance evidence and exact-revision review.
